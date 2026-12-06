@@ -1,0 +1,15 @@
+support_task:
+  description: >
+    A customer sent this message: "{user_message}"
+
+    Steps:
+    1. Use the search_faq tool to look for the answer in the Sahulat FAQ.
+    2. If the FAQ answers the question, reply using only the information from the FAQ.
+    3. If the FAQ does not contain the answer, or the issue is serious (payment
+       problem, complaint about a provider, missed booking), use the create_ticket
+       tool and give the customer the ticket ID.
+    Never invent policies, prices or promises.
+  expected_output: >
+    A short, polite reply to the customer, written in the same language the
+    customer used (English or Roman Urdu). If a ticket was created, include the ticket ID.
+  agent: support_agent

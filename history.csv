@@ -1,0 +1,4 @@
+time,customer,question,answer,tool_calls
+2026-12-06 15:31:07.808881,Muniba khan,what is refund policy?,"Sorry, something went wrong. Please try again in a moment.",[]
+2026-12-06 15:42:26.731138,Muniba,What is refund policy?,"Sorry, something went wrong. Please try again in a moment.",[]
+2026-12-06 15:52:42.169649,Guest,what is refund policy?,"Sorry, something went wrong. Please try again in a moment.",[]
